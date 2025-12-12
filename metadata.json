@@ -1,0 +1,5 @@
+{
+  "name": "TradFred(AI Stock Agent)",
+  "description": "Real-time stock analytics dashboard featuring live charts, technical indicators, and an embedded Gemini AI agent with tool-use capabilities to analyze market trends instantly.",
+  "requestFramePermissions": []
+}
